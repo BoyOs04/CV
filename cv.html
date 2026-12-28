@@ -3,32 +3,30 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Curriculum Vitae Ryo Claudio Linelejan — pendidikan, keterampilan, dan sertifikat bidang komputer dan jaringan.">
+    <meta name="theme-color" content="#202b35">
     <title>CV Ryo Claudio Linelejan</title>
-    <!-- Google Fonts dan Font Awesome -->
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- File CSS eksternal -->
     <style>
-    /* Critical layout guard: prevents the profile image from expanding before cv.css loads. */
-    .profile-picture{flex:0 0 108px;width:108px;max-width:108px}
-    .profile-picture img{display:block;width:108px;height:108px;max-width:108px;object-fit:cover}
-    .a4-container{width:min(210mm,100%);margin-inline:auto}
-    img{max-width:100%}
-  </style>
-  <link rel="stylesheet" href="cv.css?v=3">
+      .profile-picture { flex: 0 0 112px; width: 112px; max-width: 112px; }
+      .profile-picture img { display: block; width: 112px; height: 112px; max-width: 112px; object-fit: cover; }
+      .a4-container { width: min(210mm, 100%); margin-inline: auto; }
+      img { max-width: 100%; }
+    </style>
+    <link rel="stylesheet" href="cv.css?v=4">
   </head>
   <body>
-    <!-- Tombol Cetak (ikon) ditempatkan di pojok kanan atas -->
-    <button id="printButton" class="print-icon" aria-label="Cetak CV">
-      <i class="fas fa-print"></i>
+    <button id="printButton" class="print-icon" type="button" aria-label="Cetak CV">
+      <i class="fas fa-print" aria-hidden="true"></i>
     </button>
-
-    <!-- Container dengan ukuran A4 -->
     <div class="a4-container">
       <header class="cv-header">
         <div class="header-banner">
           <div class="profile-picture">
-            <img src="foto.png" alt="Foto Profil Ryo Claudio Linelejan">
+            <img src="foto.png" alt="Foto profil Ryo Claudio Linelejan" width="112" height="112">
           </div>
           <div class="header-text">
             <h1>Ryo Claudio Linelejan</h1>
@@ -39,16 +37,10 @@
         <aside class="contact">
           <h2>KONTAK</h2>
           <ul>
+            <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>Desa Touliang, Kec. Kakas Barat, Kab. Minahasa, Sulawesi Utara</span></li>
+            <li><i class="fas fa-phone" aria-hidden="true"></i><span>08981868117 / 082351314023</span></li>
             <li>
-              <i class="fas fa-map-marker-alt"></i>
-              Desa Touliang, Kec. Kakas Barat, Kab. Minahasa, Sulawesi Utara
-            </li>
-            <li>
-              <i class="fas fa-phone"></i>
-              08981868117 / 082351314023
-            </li>
-            <li>
-              <i class="fas fa-envelope"></i>
+              <i class="fas fa-envelope" aria-hidden="true"></i>
               <div class="emails">
                 <a href="mailto:ryoline.kerj@gmail.com">ryoline.kerj@gmail.com</a>
                 <a href="mailto:ryolinelejan01@gmail.com">ryolinelejan01@gmail.com</a>
@@ -59,14 +51,8 @@
         <section class="education">
           <h2>RIWAYAT PENDIDIKAN</h2>
           <ol>
-            <li>
-              <h3>SMP N 2 Kakas</h3>
-              <p>Sekolah Menengah Pertama (2012 - 2015)</p>
-            </li>
-            <li>
-              <h3>SMK N 1 Kakas</h3>
-              <p>Sekolah Menengah Kejuruan - Teknik Komputer Jaringan (2016 - 2018)</p>
-            </li>
+            <li><h3>SMP N 2 Kakas</h3><p>Sekolah Menengah Pertama (2012 - 2015)</p></li>
+            <li><h3>SMK N 1 Kakas</h3><p>Sekolah Menengah Kejuruan - Teknik Komputer Jaringan (2016 - 2018)</p></li>
           </ol>
         </section>
         <section class="skills">
@@ -92,7 +78,6 @@
         </section>
       </main>
     </div>
-    <!-- File JavaScript eksternal -->
     <script src="cv.js"></script>
   </body>
 </html>
